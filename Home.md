@@ -1,1 +1,1 @@
-Welcome to the codeocean wiki!
+Čia yra Spietinės sistemos.
